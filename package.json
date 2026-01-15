@@ -5,6 +5,7 @@
     "type": "git",
     "url": "https://github.com/grzracz/llm-implement.git"
   },
+  "publisher": "grzracz",
   "description": "Implement code using LLM based on selection and button press",
   "version": "1.0.0",
   "engines": {
